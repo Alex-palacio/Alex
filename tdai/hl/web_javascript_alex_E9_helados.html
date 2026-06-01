@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Ejercicio 09 — Heladería</title>
+</head>
+<body>
+
+<h1>Ejercicio 09 — Heladería</h1>
+
+<p>
+En este ejercicio el usuario elige tamaño, sabor y topping de un helado, y el programa calcula el precio final.
+</p>
+
+<script>
+
+
+// VARIABLE PRINCIPAL
+
+
+var precioTotal = 0;
+
+
+// 1. TAMAÑO
+
+var tamaño = prompt("Elige tamaño: pequeño, mediano o grande");
+
+if (tamaño == "pequeño") {
+    precioTotal = precioTotal + 1;
+} else if (tamaño == "mediano") {
+    precioTotal = precioTotal + 2;
+} else if (tamaño == "grande") {
+    precioTotal = precioTotal + 3;
+} else {
+    document.write("<p>Tamaño no válido</p>");
+}
+
+
+// 2. SABOR (USO DE SWITCH)
+
+
+var sabor = prompt("Elige sabor: vainilla, chocolate, pistacho o turrón");
+
+// básicos: vainilla, chocolate (0€)
+// premium: pistacho, turrón (+1€)
+
+switch (sabor) {
+
+    case "vainilla":
+        break;
+
+    case "chocolate":
+        break;
+
+    case "pistacho":
+        precioTotal = precioTotal + 1;
+        break;
+
+    case "turrón":
+        precioTotal = precioTotal + 1;
+        break;
+
+    default:
+        document.write("<p>Sabor no válido</p>");
+}
+
+
+// 3. TOPPING
+
+
+var topping = prompt("Elige topping: sirope, galleta, oreo o brownie");
+
+// básicos: sirope, galleta (+0.3€)
+// premium: oreo, brownie (+0.5€)
+
+if (topping == "sirope") {
+    precioTotal = precioTotal + 0.3;
+} else if (topping == "galleta") {
+    precioTotal = precioTotal + 0.3;
+} else if (topping == "oreo") {
+    precioTotal = precioTotal + 0.5;
+} else if (topping == "brownie") {
+    precioTotal = precioTotal + 0.5;
+} else {
+    document.write("<p>Topping no válido</p>");
+}
+
+
+// RESULTADO FINAL
+
+
+document.write("<h1>El precio final de tu helado es: " + precioTotal + " €</h1>");
+
+
+// IMAGEN 
+
+document.write('<img src="https://upload.wikimedia.org/wikipedia/commons/3/36/Ice_Cream_dessert_02.jpg" alt="Helado" width="300">');
+
+</script>
+
+</body>
+</html>

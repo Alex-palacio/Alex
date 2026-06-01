@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Ejercicio 07 — Condicionales 1</title>
+</head>
+<body>
+
+<h1>Ejercicio 07 — Introducción de datos y toma de decisiones</h1>
+
+<p>
+Este programa te pregunta si quiere jugar. Si responde "s",
+puede consultar el precio de una fruta mediante un menú gestionado con
+switch. Después se te pregunta si quiere realizar otra consulta.
+El programa utiliza estructuras condicionales para tomar decisiones
+según las respuestas introducidas.
+</p>
+
+<script>
+
+let jugar = prompt("¿Quieres jugar? Responde con s (si) o n (no)");
+
+if (jugar == "s") {
+
+    let fruta = prompt("Introduce una fruta con la primera letra en mayúscula");
+
+    switch (fruta) {
+        case "Naranja":
+            alert("El kilogramo de naranjas cuesta $0.59");
+            break;
+
+        case "Manzana":
+            alert("El kilogramo de manzanas cuesta $0.32");
+            break;
+
+        case "Platano":
+            alert("El kilogramo de plátanos cuesta $0.48");
+            break;
+
+        case "Cereza":
+            alert("El kilogramo de cerezas cuesta $3.00");
+            break;
+
+        case "Mango":
+        case "Papaya":
+            alert("El kilogramo de mangos y papayas cuesta $2.79");
+            break;
+
+        case "Pera":
+            alert("El kilogramo de peras cuesta $0.75");
+            break;
+
+        case "Fresa":
+            alert("El kilogramo de fresas cuesta $1.50");
+            break;
+
+        default:
+            alert("No disponemos de " + fruta);
+    }
+
+    let respuesta = prompt("¿Hay algo más que quieras consultar? Responde si o no");
+
+    if (respuesta == "si") {
+        alert("Por desgracia para ti, no dispongo del tiempo suficiente para solucionar tus problemas, que tengas un buen dia.");
+    }
+    else if (respuesta == "no") {
+        alert("Muchas gracias por tu consulta.");
+    }
+    else {
+        alert("Debes responder únicamente si o no.");
+    }
+
+}
+else if (jugar == "n") {
+
+    alert("Es una pena que no quieras participar, tu te lo pierdes nene.");
+
+}
+else {
+
+    alert("Respuesta incorrecta. Debes escribir s o n.");
+
+}
+
+</script>
+
+</body>
+</html>
